@@ -3,7 +3,7 @@
 # **Getting started**
 
 * [Installing your device](https://github.com/Springer-Electronics/GambitDriver/wiki/Installing-your-device)
-* Installing GambitDriver
+* [Installing GambitDriver](https://github.com/Springer-Electronics/GambitDriver/wiki/Installing-GambitDriver)
 
 
 # **Basic Info**
