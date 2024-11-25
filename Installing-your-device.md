@@ -1,6 +1,6 @@
 # **Table of contents**
 
-* Installation video
+* [Installation video](https://github.com/Springer-Electronics/GambitDriver/wiki/Installing-your-device#installation-video)
 * Installation instructions
 * Common problems and troubleshooting
 
