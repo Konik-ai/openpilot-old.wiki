@@ -1,3 +1,5 @@
+![installingGambitDriver](https://github.com/user-attachments/assets/edfed93d-f056-4f51-8126-bba90004fab7)
+
 ## A couple of things...
 Have the following conditions met before installing GambitDriver.
 * If you have not already, finish [setting up your device](https://github.com/Springer-Electronics/GambitDriver/wiki/Installing-your-device) inside your car.
