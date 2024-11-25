@@ -1,3 +1,5 @@
+![installingYourDevice](https://github.com/user-attachments/assets/5e021b0c-835b-4adb-ba56-ff21e55da888)
+
 # **Table of contents**
 
 * [Installation video](https://github.com/Springer-Electronics/GambitDriver/wiki/Installing-your-device#installation-video)
